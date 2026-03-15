@@ -1,0 +1,31 @@
+# ============================================================
+#  HandwritingOCR — wymagania Python
+#  Instalacja: pip install -r requirements.txt
+# ============================================================
+
+# --- Model TrOCR (Hugging Face) ---
+transformers>=4.40.0
+torch>=2.2.0
+torchvision>=0.17.0
+
+# --- Przetwarzanie obrazów ---
+opencv-python>=4.9.0
+Pillow>=10.3.0
+
+# --- Detekcja języka ---
+langdetect>=1.0.9
+
+# --- Korekta ortograficzna (PL/EN/DE) ---
+pyspellchecker>=0.8.1
+
+# --- Interfejs CLI (ładna konsola) ---
+rich>=13.7.0
+
+# --- Opcjonalnie: szybszy inference na CPU ---
+# onnxruntime>=1.18.0
+# optimum[onnxruntime]>=1.19.0
+
+# --- Opcjonalnie: dla Apple Silicon (MPS) ---
+# torch>=2.2.0 już zawiera MPS support
+
+
